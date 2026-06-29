@@ -43,7 +43,7 @@ echo "<br>";
 
 //Check if variable is defined
 var_dump(isset($name));
-
+echo "<br>";
 var_dump(isset($nicName));
 
 

@@ -14,6 +14,6 @@ echo '</pre>';
 $mixedArray = [15, "Apple", true];
 echo '<pre>';
 var_dump($mixedArray);
-echo '</pre>';
+echo '</pre>'; 
 
 ?>

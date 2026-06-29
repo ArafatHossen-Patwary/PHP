@@ -36,7 +36,7 @@ switch ($day) {
         break;
         
     case 3:
-        echo "Wednessday";
+        echo "Wednesday";
         break;
     default:
     echo "Invalid day";
