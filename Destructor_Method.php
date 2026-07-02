@@ -17,7 +17,7 @@
            }
           function __destruct()
           {
-            echo "Name : ". $this->name. "color : ". $this -> color."<br>";
+            echo "Name : ". $this->name ."  color : ". $this -> color."<br>";
           }
           
        

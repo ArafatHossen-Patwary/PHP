@@ -4,3 +4,28 @@
     1.3 Destroy a PHP Session
 2. PHP Filter
     2.1 PHP filter_list() Function
+    2.2 Sanitize and Validate an Email
+    2.3 PHP Types of Filters
+    2.4 Sanitize and Validate an URL
+    2.5 Validate an IP Address
+3. PHP Callback Functions
+    3.1 Use a Named Function as a Callback
+    3.2 Anonymous Function as a Callback
+    3.3 PHP Callbacks in User Defined Functions
+4 PHP and JSON
+    4.1 Encode an associative array into a JSON object
+    4.2 Decode a JSON object into a PHP object or an associative array
+    4.3 Accessing the Decoded Values 
+5 PHP Exceptions
+
+6 oop 
+    6.1 Classes and Objects
+    6.2 Constructor Method
+    6.3 destructor method 
+    6.4 Access Modifiers
+    6.5 Inheritance
+    6.6 Trait
+    6.7 Static Methods
+    6.8 Namespace
+
+7 MySQL Database 
